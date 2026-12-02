@@ -6,7 +6,7 @@ Review local browsing activity, daily/weekly charts, focus scores, achievements 
 
 ## Release status
 
-Candidate **2.2.0**; previous version **2.1.1** is confirmed in repository history; its currently published package has not been independently retrieved. Upload/submission/publication have not occurred. See [release notes](CHANGELOG.md).
+Candidate **2.3.0** is in [main](https://github.com/flegardev/Auto-life-logger/pull/4). Earlier **2.1.1** is recorded in repository history. The Chrome Web Store item and published version remain unverified. See the [release notes](CHANGELOG.md).
 
 ## Development
 
@@ -54,4 +54,4 @@ Test fixtures only; these screenshots do not represent real user activity.
 
 Understand your browsing. Keep your history private. Calm light dashboard and popup; seven-day review; transparent productive-time goal; category explanation; quiet onboarding; improved chart contrast; overlapping category flags no longer double-count in overview.
 
-[Product and release limits](docs/flagship/PRODUCT.md) · [Research](docs/flagship/RESEARCH.md) · [Store material draft](docs/flagship/STORE_MATERIALS.md). This candidate has not been submitted or published.
+[Product and release limits](docs/flagship/PRODUCT.md) · [Research](docs/flagship/RESEARCH.md) · [Store material draft](docs/flagship/STORE_MATERIALS.md).
