@@ -1,5 +1,15 @@
 # Auto Life Logger
 
+A Chrome extension for local browsing analytics, focus insights and optional interventions.
+
+[Data and storage](#architecture-and-data) · [Release status](#release-status) · [FlegarDev portfolio](https://flegardev-portfolio.vercel.app/)
+
+## Project status
+
+Review the collection and retention rules before installing. The load-unpacked instructions and package validation cover the source candidate. Store availability requires a verified listing.
+
+Source entry points are organized in `docs`, `scripts`, `tests`. See [security reporting](SECURITY.md) for sensitive findings.
+
 Review local browsing activity, daily/weekly charts, focus scores, achievements and optional distraction interventions. Export a versioned backup and merge session history from current or older backups.
 
 [Repository](https://github.com/flegardev/Auto-life-logger)
